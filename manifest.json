@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Sample Qty Autofill",
+  "version": "1.0",
+  "description": "Auto-fills Qty input with 100 when Sample Details is clicked.",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_title": "Sample Qty Autofill"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
